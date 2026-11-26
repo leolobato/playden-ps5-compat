@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Bugs and feature requests
+    url: https://github.com/leolobato/playden-ps5/issues/new/choose
+    about: Something in Playden itself is broken, or you have an idea. Test reports go here; bugs go there.
+  - name: Questions and help on Discord
+    url: https://discord.gg/wd8UjExpPA
+    about: Ask about setup, installing or anything that isn't a test report.
+  - name: Compatibility list
+    url: https://github.com/leolobato/playden-ps5/blob/main/COMPATIBILITY.md
+    about: See which games have been tested before you report one.
